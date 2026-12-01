@@ -1,11 +1,7 @@
-/* 
 // Generating Tony's Secret Price 
-let price = Math.floor(Math.random() * 100) + 1;
-*/
+const secretPrice = Math.floor(Math.random() * 100) + 1;
 
 // Guessing System
-const secretPrice = 65;
-
 function checkGuess(guess) {
     if (guess < secretPrice) {
         return "Too low";
@@ -16,7 +12,7 @@ function checkGuess(guess) {
     return "Correct!";
 }
 
-console.log(checkGuess(20));
-console.log(checkGuess(90));
-console.log(checkGuess(65));
-console.log(checkGuess(1));
+console.log("Secret Price: " + secretPrice)
+for (let i = 1; i <= 10; i++) {
+    console.log(i + ". " + checkGuess(i));
+}
