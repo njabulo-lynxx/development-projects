@@ -1,3 +1,4 @@
+/*
 // Generating Tony's Secret Price 
 const secretPrice = Math.floor(Math.random() * 100) + 1;
 
@@ -15,4 +16,28 @@ function checkGuess(guess) {
 console.log("Secret Price: " + secretPrice)
 for (let i = 1; i <= 10; i++) {
     console.log(i + ". " + checkGuess(i));
+}
+
+*/
+
+// Turn-allocation Logic
+
+const lynxx = {
+    "name": "Lynxx",
+    "guessesRemaining": 3,
+    "guessHistory": []
+};
+
+const terrah = {
+    "name": "Terrah",
+    "guessesRemaining": 3,
+    "guessHistory": []
+};
+
+let currentPlayer = lynxx;
+
+if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Lynxx") {
+    currentPlayer = terrah;
+} else if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Terrah") {
+    console.log("Let Tony cook!");
 }
