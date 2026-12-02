@@ -34,10 +34,14 @@ const terrah = {
     "guessHistory": []
 };
 
+let gameState = "playing";
 let currentPlayer = lynxx;
 
-if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Lynxx") {
+if (gameState === "playing") {
+    if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Lynxx") {
     currentPlayer = terrah;
-} else if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Terrah") {
-    console.log("Let Tony cook!");
+    } else if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Terrah") {
+        console.log("Let Tony cook!");
+        gameState = "finalGuess";
+    }
 }
