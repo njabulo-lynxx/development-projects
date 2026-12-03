@@ -35,13 +35,33 @@ const terrah = {
 };
 
 let gameState = "playing";
+let finalGuessUsed = false;
 let currentPlayer = lynxx;
 
-if (gameState === "playing") {
-    if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Lynxx") {
-    currentPlayer = terrah;
-    } else if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Terrah") {
-        console.log("Let Tony cook!");
-        gameState = "finalGuess";
+function allocateTurn() {
+    if (finalGuessUsed === true && currentPlayer["guessesRemaining"] === 0) {
+        gameState = "gameOver";
+    }
+
+    if (gameState === "playing") {
+        if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Lynxx") {
+            currentPlayer = terrah;
+        } else if (currentPlayer["guessesRemaining"] === 0 && currentPlayer["name"] === "Terrah") {
+            console.log("Let Tony cook!");
+            gameState = "finalGuess";
+        }
+    }
+
+    if (gameState === "finalGuess") {
+        currentPlayer = terrah;
+        currentPlayer["guessesRemaining"] += 1;
+        finalGuessUsed = true;
+        gameState = "playing";
     }
 }
+
+// Call the function
+allocateTurn();
+console.log(currentPlayer["name"]);
+console.log(currentPlayer["guessesRemaining"]);
+console.log(gameState);
