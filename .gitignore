@@ -1,0 +1,8 @@
+# Visual Studio generated files
+.vs/
+*.user
+*.suo
+
+# Python generated files
+__pycache__/
+*.py[cod]
