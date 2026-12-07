@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Coding Challenges</title>
+</head>
+<body>
+
+    <script>
+
+        function toSnake(camel) {
+
+            for (let i = 0; i < camel.length; i++) {
+                if (camel[i] === camel[i].toUpperCase()) {
+                    let tempName = camel.replace(camel[i], "_" + camel[i].toLowerCase());
+                    camel = tempName;
+                }
+            }
+
+            return camel;
+        }
+
+        console.log(toSnake("helloWorld"));
+        console.log(toSnake("myVariableName"));
+        console.log(toSnake("freecodecampDailyChallenges"));
+        console.log(toSnake("helloAAWorld"));
+
+    </script>
+
+</body>
+</html>
