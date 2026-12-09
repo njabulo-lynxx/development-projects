@@ -6,3 +6,11 @@
 # Python generated files
 __pycache__/
 *.py[cod]
+
+# Private configuration and credentials
+.env
+.env.*
+config.local.php
+
+# MyStore local database connection
+apps/MyStore/storescripts/dbconn.php

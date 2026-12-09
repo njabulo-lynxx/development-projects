@@ -1,13 +1,14 @@
 <?php
-// This file contains the database connection details and session destroy function.
 
-// Datebase Login Details
+// Database Login Details
 $dbhost = 'localhost';
-$db     = 'tony_retail';
-$dbuser = 'root';
-$dbpass = 'Password';
+$db     = 'your_database_name';
+$dbuser = 'your_database_username';
+$dbpass = 'your_database_password';
 $chrset = 'utf8mb4';
+
 $dbattr = "mysql:host=$dbhost;dbname=$db;charset=$chrset";
+
 $opts = [
     PDO::ATTR_ERRMODE               => PDO::ERRMODE_EXCEPTION,
     PDO::ATTR_DEFAULT_FETCH_MODE    => PDO::FETCH_ASSOC,
@@ -24,10 +25,9 @@ try {
 function destroySession() {
     $_SESSION = array();
 
-    if(session_id() !== "" || isset($_COOKIE[session_name()]))
-        setcookie(session_name(), '', time()-2592000, '/');
+    if (session_id() !== "" || isset($_COOKIE[session_name()])) {
+        setcookie(session_name(), '', time() - 2592000, '/');
+    }
 
     session_destroy();
 }
-
-?>
