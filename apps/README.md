@@ -30,6 +30,10 @@ Projects in this directory may include:
 - **Utilities & Tools:** Small applications designed to perform specific tasks or solve particular problems.
 - **Mobile Applications:** Experimental or developing applications designed for mobile platforms.
 
+## Projects
+
+- **[My Store](MyStore/)** – A final-year academic PHP and MySQL store application developed as a school project. It demonstrates product management using CRUD operations, a session-based shopping cart, and a checkout summary.
+
 ## Development Approach
 
 Projects are developed incrementally, with an emphasis on understanding application structure, functionality, and the technologies involved.
