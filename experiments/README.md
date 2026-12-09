@@ -65,4 +65,4 @@ Examples may include:
 
 **Active Learning & Technical Exploration**
 
-This directory will continue to evolve as I investigate programming concepts, experiment with different technologies, and explore new approaches to software development.S
+This directory will continue to evolve as I investigate programming concepts, experiment with different technologies, and explore new approaches to software development.
