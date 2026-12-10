@@ -1,80 +1,64 @@
 # Development Projects
 
-A personal repository dedicated to experimenting, learning, and developing my programming skills through hands-on projects.
+A personal repository for learning, experimenting, and developing programming skills through practical projects.
 
-This repository serves as a workspace for building small applications, exploring game development, testing programming concepts, and turning ideas into working prototypes.
+This repository contains applications, game development experiments, and smaller programming exercises. Projects vary in scope and completion, from focused learning exercises to larger applications.
 
 ## Purpose
 
-The primary purpose of this repository is **learning through experimentation**.
+The goal of this repository is to learn through hands-on development.
 
-Projects do not necessarily need to be polished, complete, or production-ready. Some exist simply to explore an idea, understand a concept, or figure out how something works.
+It provides space to:
 
-This repository provides a space to:
+- Practise programming concepts and strengthen existing skills.
+- Build applications and small projects.
+- Explore game development.
+- Experiment with ideas and test solutions.
+- Troubleshoot problems and learn from mistakes.
 
-- Experiment with programming concepts.
-- Explore new technologies, frameworks, and tools.
-- Practise and strengthen existing skills.
-- Develop small projects and proof-of-concepts.
-- Test ideas before developing them further.
-- Experiment, troubleshoot, and learn from mistakes.
-- Track progress through practical development.
+Not every project is intended to be polished, complete, or production-ready. Each project reflects work completed at a particular point in the learning process.
 
 ## Project Structure
 
-Projects are organised into three main categories:
-
-### Games
-Game development projects, prototypes, gameplay mechanics, and interactive experiences.
+The repository is organised into three main categories.
 
 ### Apps
-Websites, web applications, utilities, and other application development projects.
+
+The `apps/` directory contains application development projects, including:
+
+- **MyStore:** A PHP and MySQL e-commerce application.
+- **StudentPortal:** A student management web application developed with PHP and MySQL.
+- **Vitalize:** A gymnastics programme management application.
+- **QuizQuest:** A PHP and MySQL quiz application.
+
+See the [apps README](apps/README.md) for more information.
+
+### Games
+
+The `games/` directory contains game development projects and prototypes.
+
+- **Tony's Price:** A browser-based guessing game built with HTML, CSS, and vanilla JavaScript. It is currently a learning prototype, and its complete gameplay flow is not yet implemented.
+
+See the [games README](games/README.md) for more information.
 
 ### Experiments
-Smaller programming exercises, debugging experiments, algorithm testing, and explorations of individual concepts.
 
-Each category contains its own projects and experiments, organised into separate directories where appropriate.
+The `experiments/` directory contains smaller programming exercises, debugging practice, and focused experiments. Work is organised by language where appropriate, with separate directories for independent experiments.
 
-## Project Quality
-
-Not everything in this repository is intended to be professional or production-ready.
-
-Code and projects may be:
-
-- Experimental or incomplete.
-- Unpolished or inefficient.
-- Poorly structured.
-- Heavily commented for learning purposes.
-- Under development or temporarily abandoned.
-
-And that's okay.
-
-This repository represents the **learning process**, not necessarily the finished product.
-
-## From Experiment to Project
-
-Some ideas may eventually grow beyond their original experimental purpose.
-
-When a project reaches a stage where it warrants further development, it may be moved into its own independent repository.
-
-This allows it to receive dedicated documentation, a proper project structure, and continued development without being tied to the experimental environment.
-
-The goal is to provide a starting point for ideas that may eventually become standalone projects.
+See the [experiments README](experiments/README.md) for more information.
 
 ## Technologies
 
-Technologies used throughout this repository will vary depending on the project and what I am currently learning.
-
-Some may include:
+The repository currently contains work using:
 
 - HTML
 - CSS
 - JavaScript
 - PHP
-- Java
+- Python
 - SQL
-- Git & GitHub
-- Other programming languages, frameworks, libraries, and tools.
+
+The technologies used vary by project.
 
 ## Learning Philosophy
 
@@ -94,7 +78,7 @@ All of them contribute to the learning process.
 
 **Active Development & Learning**
 
-This repository will continue to evolve as I explore new technologies, strengthen my programming skills, and develop new ideas.
+This repository evolves as existing projects are developed, new ideas are explored, and programming skills improve.
 
 ## Author
 
@@ -102,5 +86,4 @@ This repository will continue to evolve as I explore new technologies, strengthe
 Systems Development Graduate
 
 - Portfolio: [njabulo.dev](https://njabulo.dev)
-
 - GitHub: [njabulo-lynxx](https://github.com/njabulo-lynxx)
