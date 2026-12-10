@@ -2,11 +2,14 @@
 // This file contains the database connection details and session destroy function.
 
 // Datebase Login Details
-$dbhost = 'localhost';
-$db     = 'studentportal';
-$dbuser = 'root';
-$dbpass = 'Password';
-$chrset = 'utf8mb4';
+$config = require 'C:/xampp/private-config/studentportal/config.local.php';
+
+$dbhost = $config['host'];
+$db     = $config['database'];
+$dbuser = $config['username'];
+$dbpass = $config['password'];
+$chrset = $config['charset'];
+
 $dbattr = "mysql:host=$dbhost;dbname=$db;charset=$chrset";
 $opts = [
     PDO::ATTR_ERRMODE               => PDO::ERRMODE_EXCEPTION,
