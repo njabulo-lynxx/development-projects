@@ -40,26 +40,48 @@ Experiments may be temporary, incomplete, repetitive, or abandoned once their le
 
 ## Organisation
 
-Experiments are organised into separate directories where appropriate.
+Experiments are organised according to their subject and purpose.
 
-Related experiments may be grouped together under a common category, while smaller or independent experiments can exist in their own directories.
+- **Language-specific directories:** Exercises are grouped by programming language, such as `JavaScript/`, `PHP/`, and `Python/`. Related exercises can be organised into further subdirectories where useful.
+- **Independent experiments:** Standalone experiments with their own identity or internal structure have their own directories.
+- **Focused practice collections:** Related exercises that investigate a shared topic, such as debugging, are grouped together in dedicated directories.
 
-Each experiment should remain focused on its specific objective without requiring unnecessary project structure or documentation.
+This structure keeps related work easy to find without forcing every small experiment into a separate project.
+
+## Current Structure
+
+```text
+experiments/
+├── JavaScript/
+│   ├── FreeCodeCamp/
+│   ├── objects-mastery-challenge.js
+│   ├── status-message.html
+│   └── test.html
+├── PHP/
+│   └── class-test.php
+├── Python/
+│   ├── mean.py
+│   ├── median.py
+│   ├── mode.py
+│   ├── range.py
+│   └── number_statistics_calculator.py
+├── DebugTesting/
+├── RunnerSpeedCalculator/
+└── README.md
+```
+
+Some directories contain their own supporting files and subdirectories. The structure above highlights the main categories rather than listing every file.
 
 ## Technologies
 
-Technologies and tools will vary depending on the subject being explored.
-
-Examples may include:
+The current experiments include work with:
 
 - JavaScript
 - PHP
-- Java
 - Python
 - HTML & CSS
-- SQL
-- Git & GitHub
-- Other programming languages, libraries, frameworks, and development tools.
+
+The directory may also include SQL, Git & GitHub, or other programming languages, libraries, frameworks, and development tools as new areas are explored.
 
 ## Status
 
