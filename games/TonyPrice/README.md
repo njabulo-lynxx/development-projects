@@ -60,6 +60,8 @@ The project will be developed incrementally, prioritising understanding and expe
 
 ## Project Status
 
-**In Development**
+**Early Development**
 
-The initial HTML structure and foundational CSS are being established. JavaScript gameplay implementation and additional features will follow as development progresses.
+The HTML structure and CSS styling are in place. JavaScript development has begun, with experiments involving random price generation, player data, guess history, turn allocation, and game-state logic.
+
+The complete playable guessing flow is not yet implemented. The Gameplay section describes the intended rules rather than a fully working game.
