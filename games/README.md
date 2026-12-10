@@ -1,67 +1,45 @@
 # Games
 
-A collection of game development projects, prototypes, and experiments created to explore game design, programming, and interactive experiences.
+A collection of game projects and prototypes developed to explore game programming and interactive experiences.
 
-This directory serves as a workspace for experimenting with gameplay mechanics, developing game concepts, and learning the technical foundations of game development.
+This directory currently contains a browser-based guessing game built around characters and ideas from an original fictional world.
 
 ## Purpose
 
-The primary purpose of this category is to develop my game development skills through practical experimentation.
+The purpose of this category is to learn game development through practical projects, starting with small experiences and gradually exploring more involved game systems.
 
-Projects may focus on individual mechanics, small playable experiences, or larger game concepts.
+The focus is on understanding how gameplay rules, program logic, and player interaction work together.
 
-Some objectives include:
+## Current Projects
 
-- Exploring gameplay mechanics and interactions.
-- Learning game programming concepts.
-- Experimenting with player movement, physics, and collision detection.
-- Developing game logic and systems.
-- Exploring game interfaces and user interactions.
-- Testing ideas before developing them into larger games.
+- **[Tony's Price](TonyPrice/)** – A browser-based guessing game built with HTML, CSS, and vanilla JavaScript. Its current work explores random number generation, guess comparison, player data stored in objects, guess-history arrays, turn allocation, and game-state logic.
 
-## Project Types
-
-Projects in this directory may include:
-
-- **Game Prototypes:** Early versions of game ideas used to explore their mechanics and functionality.
-- **Gameplay Experiments:** Small projects focused on individual mechanics or gameplay systems.
-- **Mini Games:** Small, playable games developed for learning and experimentation.
-- **Interactive Experiences:** Projects that explore player interaction and game-related functionality.
-
-## Development Approach
-
-Projects are developed incrementally, with an emphasis on understanding how game systems work rather than immediately pursuing a finished product.
-
-Depending on the project, development may involve experimenting with:
-
-- Game logic and state management.
-- Player input and movement.
-- Physics and collision detection.
-- Animations and visual feedback.
-- Sound and interactive elements.
-- Game interfaces and user experience.
-
-## Project Progression
-
-Some prototypes and experiments may eventually develop into standalone games.
-
-When a project reaches a suitable stage for independent development, it may be moved into its own repository with dedicated documentation, structure, and continued development.
+Tony's Price is currently a learning prototype. Its HTML and CSS establish the page structure and visual presentation, while the JavaScript file contains early experiments with gameplay logic. The complete playable guessing flow is not implemented yet.
 
 ## Technologies
 
-Technologies and tools will vary depending on the project.
-
-Examples may include:
+The current game project uses:
 
 - HTML
 - CSS
-- JavaScript
-- Game development frameworks and engines
-- Graphics and audio tools
-- Other programming languages and development technologies
+- JavaScript (Vanilla)
+
+No game engine or external framework is currently used.
+
+## Development Approach
+
+Game projects are developed incrementally, with an emphasis on understanding the underlying logic and building features deliberately.
+
+The concepts documented here will reflect the projects that actually exist in this directory. Additional topics will be included as they are explored in a game project.
+
+## Project Progression
+
+A prototype may eventually develop into a more complete standalone game.
+
+When a project reaches a suitable stage for independent development, it may be moved into its own repository with dedicated documentation, structure, and continued development.
 
 ## Status
 
-**Active Development & Experimentation**
+**Early Game Development**
 
-This directory will continue to grow as I explore game development concepts, experiment with new mechanics, and develop new game ideas.
+This directory currently contains one learning prototype. Its documentation and scope will be updated as the project develops and additional games are added.
