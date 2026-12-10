@@ -1,14 +1,14 @@
 # Apps
 
-A collection of application development projects, prototypes, and experiments created to explore software development, web technologies, and practical solutions.
+A collection of application development projects built to explore software development, web technologies, and practical solutions.
 
-This directory serves as a workspace for building websites, developing applications, experimenting with user interfaces, and exploring different approaches to solving problems through software.
+This directory is dedicated to websites and applications with a broader purpose or feature set. Smaller, focused programming exercises and technical experiments are organised separately in `experiments/`.
 
 ## Purpose
 
-The primary purpose of this category is to develop my application development skills through practical projects and experimentation.
+The primary purpose of this category is to develop application development skills through practical projects.
 
-Projects may range from simple website experiments to functional applications and larger software concepts.
+Projects may range from functional web applications to early versions of larger software ideas.
 
 Some objectives include:
 
@@ -27,12 +27,16 @@ Projects in this directory may include:
 - **Websites:** Static or dynamic websites built to explore web development concepts and techniques.
 - **Web Applications:** Browser-based applications with interactive functionality and application logic.
 - **Application Prototypes:** Early versions of application ideas used to explore their structure and functionality.
-- **Utilities & Tools:** Small applications designed to perform specific tasks or solve particular problems.
-- **Mobile Applications:** Experimental or developing applications designed for mobile platforms.
+- **Utilities & Tools:** Applications designed to perform specific tasks or solve particular problems.
 
 ## Projects
 
-- **[My Store](MyStore/)** – A final-year academic PHP and MySQL store application developed as a school project. It demonstrates product management using CRUD operations, a session-based shopping cart, and a checkout summary.
+- **[MyStore](MyStore/)** – A final-year academic PHP and MySQL e-commerce application. It includes product management, customer accounts, a session-based shopping cart, and a checkout summary.
+- **[StudentPortal](StudentPortal/)** – A student management web application being developed with PHP and MySQL.
+- **[Vitalize](Vitalize/)** – A gymnastics programme management application exploring programme management, enrolment, attendance, and progress tracking.
+- **[QuizQuest](QuizQuest/)** – A quiz application exploring question management, quiz features, and leaderboard functionality.
+
+These projects represent different stages of development and learning. Their inclusion here documents the work and its direction; it does not imply that every application is complete or portfolio-ready.
 
 ## Development Approach
 
@@ -56,21 +60,18 @@ When a project reaches a suitable stage for independent development, it may be m
 
 ## Technologies
 
-Technologies and tools will vary depending on the project.
+Technologies vary depending on the project. The applications currently represented in this directory include:
 
-Examples may include:
-
-- HTML
-- CSS
+- HTML and CSS
 - JavaScript
 - PHP
-- Java
-- SQL
-- Frameworks and libraries
-- Development tools and other programming technologies
+- MySQL and SQL
+- PDO for database access in relevant PHP projects
+
+Additional tools, libraries, or technologies may be introduced as individual projects develop.
 
 ## Status
 
-**Active Development & Experimentation**
+**Application Development Projects**
 
-This directory will continue to grow as I explore application development, strengthen my technical skills, and develop new software ideas.
+This directory contains applications at different stages of development, from academic work to ongoing learning projects. It will evolve as existing applications develop and new software ideas are explored.
