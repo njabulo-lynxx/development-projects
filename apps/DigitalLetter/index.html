@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3ede4">
+  <meta name="description" content="A birthday letter made with love and gratitude.">
+  <title>A Letter For Someone Dear</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <main class="app-shell">
+    <section class="envelope-screen" id="envelopeScreen" aria-label="Birthday letter envelope">
+      <div class="envelope-wrap">
+        <button class="envelope" id="openEnvelope" type="button" aria-label="Open your letter">
+          <span class="envelope__back"></span>
+          <span class="envelope__letter"></span>
+          <span class="envelope__front"></span>
+          <span class="envelope__flap"></span>
+          <span class="wax-seal" aria-hidden="true"><span>✦</span></span>
+        </button>
+        <p class="open-prompt">Open your letter</p>
+      </div>
+    </section>
+
+    <section class="reading-screen" id="readingScreen" aria-label="Birthday letter" hidden>
+      <header class="reading-header">
+        <span class="header-mark">A LETTER, MADE WITH LOVE</span>
+        <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Play background music">
+          <span class="music-icon" aria-hidden="true">♫</span>
+          <span class="music-label">Music off</span>
+        </button>
+      </header>
+
+      <div class="book-area">
+        <div class="stationery" id="stationery">
+          <div class="stationery__inner">
+            <div class="cover-page page-content" data-page="0">
+              <p class="eyebrow">A BIRTHDAY TRIBUTE</p>
+              <div class="cover-ornament" aria-hidden="true">✦</div>
+              <h1>For Someone<br>Dear</h1>
+              <p class="cover-subtitle">A few words of gratitude, appreciation, and love.</p>
+              <div class="cover-rule"></div>
+              <p class="cover-signature">A LETTER FROM NJABULO</p>
+            </div>
+
+            <article class="letter-page page-content" data-page="1" aria-label="Page 2">
+              <p>Good morning, afternoon and night!</p>
+              <p>I don't know what time you'll be opening this letter, but I wanted to make sure I had considered every possible contingency. Also, "ukubhala ngesiZulu kuyakhathaza", so I'll stick with English. It is what it is.</p>
+              <p>Happy birthday, Ma!</p>
+              <p>This is the first time I'm actually celebrating your birthday, and the first time I'm doing so with a clearer head.</p>
+              <p>I'm not a particularly talkative person. I'm more action-oriented, and it's always been difficult when people don't understand that. Sometimes, I feel like I have to jump through hoops or go out of my way just to fit in. I never liked that. It got on my nerves.</p>
+            </article>
+
+            <article class="letter-page page-content" data-page="2" aria-label="Page 3">
+              <p class="standalone-line">But you showed up.</p>
+              <p>You were already there. I was just too caught up in my own insecurities, trapped by the limitations of my mind, and searching for help from people who wouldn't immediately judge me.</p>
+              <p>Thank you, Ma, for everything. Most people only begin to appreciate something once it's gone. I don't want that to be the case when it comes to you. Thank you for always having my best interests at heart. You're always concerned about me, always looking out for me, and I appreciate that more than I can properly express.</p>
+            </article>
+
+            <article class="letter-page page-content" data-page="3" aria-label="Page 4">
+              <p>Thank you for comforting me when I believed all was lost. Sometimes, even crying feels like asking too much of other people. I didn't want to become a burden, so I got used to hiding how I felt because I believed that was more convenient for everyone around me.</p>
+              <p>Thank you for gently challenging those beliefs and helping me find my way back to myself. You trusted me with responsibilities even when I didn't feel worthy of them. You taught me, even when I felt lost and confused.</p>
+            </article>
+
+            <article class="letter-page page-content" data-page="4" aria-label="Page 5">
+              <p>Thank you for the Saturday Easter lessons. I've learned so much and grown as a person. Thank you for appointing me as a Sunday School teacher, too.</p>
+              <p>Those kids are like wild animals! It's by grace that I survive a single minute with them, let alone an entire hour!</p>
+              <p>But seriously, managing them has helped me mentally, spiritually, and even socially, to some extent. And now I'm being called a teacher, an uncle, and a trusted adult. Huh? Who would have thought?</p>
+            </article>
+
+            <article class="letter-page page-content" data-page="5" aria-label="Page 6">
+              <p>I will continue to grow and strive to become a better version of myself, and I'm grateful for the part you've played in that journey.</p>
+              <p>May God bless you with a long and fruitful life. Long enough for you to see every seed you've planted grow into beautifully ripe fruit.</p>
+              <p>You're among the top five people I want to help reach heights they never imagined. Not because I owe you anything, but because I want to show you that your investment in me was never in vain.</p>
+            </article>
+
+            <article class="letter-page letter-page--joke page-content" data-page="6" aria-label="Page 7">
+              <p class="standalone-line">Now, there's something else we need to discuss.</p>
+              <p>Thando is cold. I'll just come out and say it. She's deep-freeze-level cold. Antarctica-level cold!</p>
+              <p>It still confuses me how someone can be both hot and cold. Hearing her talk is like eating honey. Talking to her, however, is like being hit on the head with a hammer. Like, why? 😂</p>
+            </article>
+
+            <article class="letter-page page-content" data-page="7" aria-label="Page 8">
+              <p>Jokes aside, thank you for all the things I remember, and even those I've forgotten. Thank you, too, for allowing Miss NMI to help me out with the kids last year. It was a lot of fun, and I genuinely appreciated the experience.</p>
+            </article>
+
+            <article class="letter-page final-page page-content" data-page="8" aria-label="Page 9">
+              <p>I hope you're enjoying, or are going to enjoy, the rest of your birthday.</p>
+              <p class="closing">With love,</p>
+              <p class="signature">Njabulo</p>
+              <p class="postscript"><strong>P.S.</strong> I'm serious. She scares me sometimes.</p>
+              <a class="download-link" href="assets/birthday-letter.pdf" download="birthday-letter.pdf">Download your letter <span aria-hidden="true">↓</span></a>
+            </article>
+
+          </div>
+
+          <span class="stationery-flower flower-one" aria-hidden="true">✿</span>
+          <span class="stationery-flower flower-two" aria-hidden="true">✧</span>
+
+        </div>
+      </div>
+
+      <footer class="reading-footer">
+        <div class="page-count" id="pageCount" aria-live="polite">PAGE 1 OF 9</div>
+        <nav class="page-controls" aria-label="Letter page navigation">
+          <button class="nav-button nav-button--previous" id="previousPage" type="button" disabled>Previous</button>
+          <button class="nav-button nav-button--next" id="nextPage" type="button">Next</button>
+        </nav>
+        <button class="read-again" id="readAgain" type="button" hidden>Read again</button>
+      </footer>
+
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" src="assets/birthday-song.mp3" preload="none" loop></audio>
+  
+</body>
+</html>
